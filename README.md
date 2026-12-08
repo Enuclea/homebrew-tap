@@ -12,6 +12,8 @@ Workspace-isolated browser for multi-organization work (macOS Apple Silicon, mac
 brew install --cask enuclea/tap/bulkhead
 ```
 
+> On Homebrew 7+, if prompted that `enuclea/tap` is an untrusted third-party tap, run `brew trust enuclea/tap` first and then re-run the install command.
+
 ### Upgrade
 
 ```bash
