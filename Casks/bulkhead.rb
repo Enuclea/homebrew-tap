@@ -2,8 +2,7 @@ cask "bulkhead" do
   version "0.1.0"
   sha256 "224d9ec10060af74cc8f4fd765a91e16da3fc53bff55d6af6092d7dcab7dce9d"
 
-  url "https://github.com/Enuclea/Bulkhead/releases/download/v#{version}/Bulkhead-#{version}-arm64.dmg",
-      verified: "github.com/Enuclea/Bulkhead/"
+  url "https://github.com/Enuclea/Bulkhead/releases/download/v#{version}/Bulkhead-#{version}-arm64.dmg"
   name "Bulkhead"
   desc "Workspace-isolated browser for multi-organization work"
   homepage "https://runbulkhead.com/"
