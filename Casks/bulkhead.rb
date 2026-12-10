@@ -1,6 +1,6 @@
 cask "bulkhead" do
-  version "0.1.2"
-  sha256 "5a4a72c75ffcd4f06329f4d1b61d2dae7c1c59caf34ab8d5f6d897869045e4fd"
+  version "0.2.0"
+  sha256 "8b72b5d23bc8433430a4cc08957f410563daf00f53f2b746ea4c94fe864b6a45"
 
   url "https://github.com/Enuclea/Bulkhead/releases/download/v#{version}/Bulkhead-#{version}-arm64.dmg"
   name "Bulkhead"
